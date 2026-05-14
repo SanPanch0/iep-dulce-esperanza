@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I.E.P Dulce Esperanza - Jardín de Niños</title>
+  <meta name="description" content="I.E.P Dulce Esperanza - Educación inicial con amor, creatividad y valores. Estimulación temprana, talleres y más en ADV Los Perales de Alto Qosqo.">
+  <meta name="keywords" content="jardín de niños, educación inicial, estimulación temprana, colegio inicial, Dulce Esperanza, Qosqo">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-content">
+      <div class="loader-heart">
+        <i class="fas fa-heart"></i>
+      </div>
+      <div class="loader-text">I.E.P Dulce Esperanza</div>
+      <div class="loader-bar"></div>
+    </div>
+  </div>
+
+  <!-- WHATSAPP FLOATING BUTTON -->
+  <a href="https://wa.me/51944566294?text=Hola,%20quiero%20información%20sobre%20la%20I.E.P%20Dulce%20Esperanza" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <div class="whatsapp-tooltip">Escríbenos</div>
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <i class="fas fa-school"></i>
+        <span>I.E.P <strong>Dulce Esperanza</strong></span>
+      </div>
+      <div class="nav-toggle" id="navToggle" aria-label="Menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio" class="active">Inicio</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#talleres">Talleres</a></li>
+        <li><a href="#estimulacion">Estimulación</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- INICIO - HERO / SLIDER -->
+  <section id="inicio">
+    <div class="slider-container">
+      <div class="slider-track" id="sliderTrack">
+        <div class="slide" style="background-image: url('images/img1.jpeg')">
+          <div class="slide-overlay"></div>
+          <div class="slide-content">
+            <span class="slide-badge">Bienvenidos</span>
+            <h1>I.E.P Dulce Esperanza</h1>
+            <p>Educamos con amor, creatividad y valores para un mejor futuro.</p>
+            <div class="slide-buttons">
+              <a href="#contacto" class="btn-primary">Contáctanos</a>
+              <a href="#contacto" class="btn-secondary">Matrícula Abierta</a>
+              <a href="https://wa.me/51944566294?text=Hola,%20quiero%20información%20sobre%20la%20I.E.P%20Dulce%20Esperanza" class="btn-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+            </div>
+          </div>
+        </div>
+        <div class="slide" style="background-image: url('images/img2.jpeg')">
+          <div class="slide-overlay"></div>
+          <div class="slide-content">
+            <span class="slide-badge">Educación Inicial</span>
+            <h1>Aprendizaje con Alegría</h1>
+            <p>Formamos niños felices, creativos y llenos de valores.</p>
+            <div class="slide-buttons">
+              <a href="#contacto" class="btn-primary">Contáctanos</a>
+              <a href="#contacto" class="btn-secondary">Matrícula Abierta</a>
+              <a href="https://wa.me/51944566294?text=Hola,%20quiero%20información%20sobre%20la%20I.E.P%20Dulce%20Esperanza" class="btn-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+            </div>
+          </div>
+        </div>
+        <div class="slide" style="background-image: url('images/img3.jpeg')">
+          <div class="slide-overlay"></div>
+          <div class="slide-content">
+            <span class="slide-badge">Estimulación Temprana</span>
+            <h1>Descubre su Potencial</h1>
+            <p>Desarrollamos habilidades desde los primeros años.</p>
+            <div class="slide-buttons">
+              <a href="#contacto" class="btn-primary">Contáctanos</a>
+              <a href="#contacto" class="btn-secondary">Matrícula Abierta</a>
+              <a href="https://wa.me/51944566294?text=Hola,%20quiero%20información%20sobre%20la%20I.E.P%20Dulce%20Esperanza" class="btn-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="slider-btn slider-prev" id="sliderPrev" aria-label="Anterior"><i class="fas fa-chevron-left"></i></button>
+      <button class="slider-btn slider-next" id="sliderNext" aria-label="Siguiente"><i class="fas fa-chevron-right"></i></button>
+      <div class="slider-dots" id="sliderDots"></div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <i class="fas fa-calendar-alt"></i>
+          <span class="stat-number" data-target="10">0</span>
+          <span class="stat-label">Años de Experiencia</span>
+        </div>
+        <div class="stat-item">
+          <i class="fas fa-child"></i>
+          <span class="stat-number" data-target="250">0</span>
+          <span class="stat-label">Niños Felices</span>
+        </div>
+        <div class="stat-item">
+          <i class="fas fa-chalkboard-teacher"></i>
+          <span class="stat-number" data-target="20">0</span>
+          <span class="stat-label">Educadores</span>
+        </div>
+        <div class="stat-item">
+          <i class="fas fa-trophy"></i>
+          <span class="stat-number" data-target="15">0</span>
+          <span class="stat-label">Talleres</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOSOTROS -->
+  <section id="nosotros">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Conócenos</span>
+        <h2>Sobre Nosotros</h2>
+        <div class="section-divider">
+          <span></span><i class="fas fa-star"></i><span></span>
+        </div>
+      </div>
+      <div class="nosotros-grid">
+        <div class="nosotros-image">
+          <div class="nosotros-img-frame">
+            <img src="images/img4.jpeg" alt="I.E.P Dulce Esperanza" loading="lazy">
+            <div class="nosotros-img-badge">+10 años</div>
+          </div>
+        </div>
+        <div class="nosotros-content">
+          <div class="nosotros-historia">
+            <h3><i class="fas fa-book-open"></i> Nuestra Historia</h3>
+            <p>I.E.P Dulce Esperanza nació del sueño de brindar una educación inicial de calidad, basada en amor, respeto y creatividad. Desde nuestros inicios en ADV Los Perales de Alto Qosqo, hemos crecido junto a nuestra comunidad, formando niños felices y preparados para el futuro.</p>
+          </div>
+          <div class="nosotros-mv">
+            <div class="nosotros-card">
+              <i class="fas fa-bullseye"></i>
+              <h4>Misión</h4>
+              <p>Ofrecer una educación integral y personalizada que desarrolle las capacidades cognitivas, emocionales, sociales y físicas de cada niño en un ambiente seguro y afectuoso.</p>
+            </div>
+            <div class="nosotros-card">
+              <i class="fas fa-eye"></i>
+              <h4>Visión</h4>
+              <p>Ser una institución educativa líder en educación inicial, reconocida por formar niños seguros, creativos y con sólidos valores humanos.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="nosotros-bottom">
+        <div class="nosotros-card">
+          <i class="fas fa-hand-heart"></i>
+          <h4>Valores</h4>
+          <ul>
+            <li>Respeto y empatía</li>
+            <li>Responsabilidad</li>
+            <li>Creatividad e innovación</li>
+            <li>Amor por el aprendizaje</li>
+            <li>Trabajo en equipo</li>
+          </ul>
+        </div>
+        <div class="nosotros-card">
+          <i class="fas fa-graduation-cap"></i>
+          <h4>Objetivos Educativos</h4>
+          <ul>
+            <li>Estimular el desarrollo integral</li>
+            <li>Fomentar la autonomía</li>
+            <li>Desarrollar habilidades sociales</li>
+            <li>Potenciar la creatividad</li>
+            <li>Preparar para la educación primaria</li>
+          </ul>
+        </div>
+        <div class="nosotros-card">
+          <i class="fas fa-heart"></i>
+          <h4>Compromiso</h4>
+          <p>Brindar un entorno seguro, inclusivo y estimulante donde cada niño descubra su potencial único y desarrolle el amor por el conocimiento.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TALLERES -->
+  <section id="talleres">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Actividades</span>
+        <h2>Nuestros Talleres</h2>
+        <div class="section-divider">
+          <span></span><i class="fas fa-star"></i><span></span>
+        </div>
+      </div>
+      <div class="talleres-grid">
+        <div class="taller-card">
+          <div class="taller-img">
+            <img src="images/img5.jpeg" alt="Música" loading="lazy">
+            <div class="taller-overlay">
+              <span>Ver más</span>
+            </div>
+          </div>
+          <div class="taller-info">
+            <i class="fas fa-music"></i>
+            <h3>Música</h3>
+            <p>Desarrollamos habilidades auditivas, rítmicas y expresivas a través de canciones, instrumentos y juegos musicales.</p>
+          </div>
+        </div>
+        <div class="taller-card">
+          <div class="taller-img">
+            <img src="images/img6.jpeg" alt="Danza" loading="lazy">
+            <div class="taller-overlay">
+              <span>Ver más</span>
+            </div>
+          </div>
+          <div class="taller-info">
+            <i class="fas fa-futbol"></i>
+            <h3>Danza</h3>
+            <p>Fomentamos la coordinación, el ritmo y la expresión corporal a través de bailes folklóricos y modernos.</p>
+          </div>
+        </div>
+        <div class="taller-card">
+          <div class="taller-img">
+            <img src="images/img7.jpeg" alt="Pintura" loading="lazy">
+            <div class="taller-overlay">
+              <span>Ver más</span>
+            </div>
+          </div>
+          <div class="taller-info">
+            <i class="fas fa-palette"></i>
+            <h3>Pintura</h3>
+            <p>Estimulamos la creatividad y la motricidad fina mediante técnicas de dibujo, pintura y manualidades.</p>
+          </div>
+        </div>
+        <div class="taller-card">
+          <div class="taller-img">
+            <img src="images/img8.jpeg" alt="Psicomotricidad" loading="lazy">
+            <div class="taller-overlay">
+              <span>Ver más</span>
+            </div>
+          </div>
+          <div class="taller-info">
+            <i class="fas fa-running"></i>
+            <h3>Psicomotricidad</h3>
+            <p>Desarrollamos habilidades motoras gruesas y finas mediante juegos, circuitos y actividades de movimiento.</p>
+          </div>
+        </div>
+        <div class="taller-card">
+          <div class="taller-img">
+            <img src="images/img9.jpeg" alt="Inglés" loading="lazy">
+            <div class="taller-overlay">
+              <span>Ver más</span>
+            </div>
+          </div>
+          <div class="taller-info">
+            <i class="fas fa-language"></i>
+            <h3>Inglés</h3>
+            <p>Introducimos el idioma inglés de forma lúdica y natural a través de canciones, cuentos y juegos interactivos.</p>
+          </div>
+        </div>
+        <div class="taller-card">
+          <div class="taller-img">
+            <img src="images/img1.jpeg" alt="Juegos didácticos" loading="lazy">
+            <div class="taller-overlay">
+              <span>Ver más</span>
+            </div>
+          </div>
+          <div class="taller-info">
+            <i class="fas fa-puzzle-piece"></i>
+            <h3>Juegos Didácticos</h3>
+            <p>Aprendemos jugando con materiales educativos que desarrollan el pensamiento lógico y la resolución de problemas.</p>
+          </div>
+        </div>
+        <div class="taller-card">
+          <div class="taller-img">
+            <img src="images/img2.jpeg" alt="Lectura infantil" loading="lazy">
+            <div class="taller-overlay">
+              <span>Ver más</span>
+            </div>
+          </div>
+          <div class="taller-info">
+            <i class="fas fa-book-reader"></i>
+            <h3>Lectura Infantil</h3>
+            <p>Fomentamos el amor por la lectura a través de cuentos, fábulas y actividades de comprensión lectora.</p>
+          </div>
+        </div>
+        <div class="taller-card">
+          <div class="taller-img">
+            <img src="images/img3.jpeg" alt="Expresión artística" loading="lazy">
+            <div class="taller-overlay">
+              <span>Ver más</span>
+            </div>
+          </div>
+          <div class="taller-info">
+            <i class="fas fa-theater-masks"></i>
+            <h3>Expresión Artística</h3>
+            <p>Potenciamos la imaginación y la comunicación a través del teatro, la dramatización y las artes plásticas.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESTIMULACIÓN TEMPRANA -->
+  <section id="estimulacion">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Desarrollo</span>
+        <h2>Estimulación Temprana</h2>
+        <div class="section-divider">
+          <span></span><i class="fas fa-star"></i><span></span>
+        </div>
+      </div>
+      <div class="estimulacion-grid">
+        <div class="estimulacion-item">
+          <div class="estimulacion-icon">
+            <i class="fas fa-brain"></i>
+          </div>
+          <h3>Desarrollo Cognitivo</h3>
+          <p>Actividades que estimulan el pensamiento, la memoria, la atención y la resolución de problemas desde los primeros años.</p>
+        </div>
+        <div class="estimulacion-item">
+          <div class="estimulacion-icon">
+            <i class="fas fa-hand-paper"></i>
+          </div>
+          <h3>Desarrollo Motriz</h3>
+          <p>Ejercicios y juegos que fortalecen la motricidad gruesa y fina, mejorando la coordinación y el equilibrio.</p>
+        </div>
+        <div class="estimulacion-item">
+          <div class="estimulacion-icon">
+            <i class="fas fa-laptop-code"></i>
+          </div>
+          <h3>Aprendizaje Interactivo</h3>
+          <p>Métodos educativos innovadores que combinan tecnología, juegos y experiencias sensoriales para un aprendizaje significativo.</p>
+        </div>
+        <div class="estimulacion-item">
+          <div class="estimulacion-icon">
+            <i class="fas fa-lightbulb"></i>
+          </div>
+          <h3>Creatividad</h3>
+          <p>Espacios y materiales diseñados para despertar la imaginación y la expresión creativa de cada niño.</p>
+        </div>
+        <div class="estimulacion-item">
+          <div class="estimulacion-icon">
+            <i class="fas fa-users"></i>
+          </div>
+          <h3>Actividades Dinámicas</h3>
+          <p>Talleres y juegos grupales que promueven la socialización, el trabajo en equipo y la comunicación efectiva.</p>
+        </div>
+        <div class="estimulacion-item">
+          <div class="estimulacion-icon">
+            <i class="fas fa-star"></i>
+          </div>
+          <h3>Beneficios</h3>
+          <p>Mejora el desarrollo emocional, fortalece la autoestima, potencia el lenguaje y prepara para el éxito escolar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERÍA -->
+  <section id="galeria">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Recuerdos</span>
+        <h2>Galería</h2>
+        <div class="section-divider">
+          <span></span><i class="fas fa-star"></i><span></span>
+        </div>
+      </div>
+      <div class="galeria-grid" id="galeriaGrid">
+        <div class="galeria-item">
+          <img src="images/img1.jpeg" alt="Actividad educativa" loading="lazy">
+          <div class="galeria-overlay">
+            <div class="galeria-info">
+              <h4>Actividades</h4>
+              <p>Aprendizaje divertido</p>
+            </div>
+          </div>
+        </div>
+        <div class="galeria-item">
+          <img src="images/img2.jpeg" alt="Niños en clase" loading="lazy">
+          <div class="galeria-overlay">
+            <div class="galeria-info">
+              <h4>Niños</h4>
+              <p>Momentos de alegría</p>
+            </div>
+          </div>
+        </div>
+        <div class="galeria-item">
+          <img src="images/img3.jpeg" alt="Evento especial" loading="lazy">
+          <div class="galeria-overlay">
+            <div class="galeria-info">
+              <h4>Eventos</h4>
+              <p>Celebraciones especiales</p>
+            </div>
+          </div>
+        </div>
+        <div class="galeria-item">
+          <img src="images/img4.jpeg" alt="Aulas" loading="lazy">
+          <div class="galeria-overlay">
+            <div class="galeria-info">
+              <h4>Aulas</h4>
+              <p>Espacios de aprendizaje</p>
+            </div>
+          </div>
+        </div>
+        <div class="galeria-item galeria-item--wide">
+          <img src="images/img5.jpeg" alt="Juegos" loading="lazy">
+          <div class="galeria-overlay">
+            <div class="galeria-info">
+              <h4>Juegos</h4>
+              <p>Diversión educativa</p>
+            </div>
+          </div>
+        </div>
+        <div class="galeria-item">
+          <img src="images/img6.jpeg" alt="Profesores" loading="lazy">
+          <div class="galeria-overlay">
+            <div class="galeria-info">
+              <h4>Profesores</h4>
+              <p>Equipo educativo</p>
+            </div>
+          </div>
+        </div>
+        <div class="galeria-item galeria-item--tall">
+          <img src="images/img7.jpeg" alt="Celebraciones" loading="lazy">
+          <div class="galeria-overlay">
+            <div class="galeria-info">
+              <h4>Celebraciones</h4>
+              <p>Días especiales</p>
+            </div>
+          </div>
+        </div>
+        <div class="galeria-item">
+          <img src="images/img8.jpeg" alt="Actividades al aire libre" loading="lazy">
+          <div class="galeria-overlay">
+            <div class="galeria-info">
+              <h4>Al Aire Libre</h4>
+              <p>Explorando el mundo</p>
+            </div>
+          </div>
+        </div>
+        <div class="galeria-item">
+          <img src="images/img9.jpeg" alt="Arte infantil" loading="lazy">
+          <div class="galeria-overlay">
+            <div class="galeria-info">
+              <h4>Arte</h4>
+              <p>Creatividad sin límites</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox">
+    <button class="lightbox-close" id="lightboxClose">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev"><i class="fas fa-chevron-left"></i></button>
+    <img src="" alt="Lightbox" id="lightboxImg">
+    <button class="lightbox-nav lightbox-next" id="lightboxNext"><i class="fas fa-chevron-right"></i></button>
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+  </div>
+
+  <!-- BLOG -->
+  <section id="blog">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Artículos</span>
+        <h2>Nuestro Blog</h2>
+        <div class="section-divider">
+          <span></span><i class="fas fa-star"></i><span></span>
+        </div>
+      </div>
+      <div class="blog-grid">
+        <article class="blog-card">
+          <div class="blog-img">
+            <img src="images/img1.jpeg" alt="Educación infantil" loading="lazy">
+            <span class="blog-date">Mayo 2026</span>
+          </div>
+          <div class="blog-content">
+            <span class="blog-category">Educación Infantil</span>
+            <h3>La importancia de la educación inicial en el desarrollo infantil</h3>
+            <p>Descubre cómo los primeros años de vida son fundamentales para el desarrollo cognitivo, emocional y social de los niños.</p>
+            <a href="#" class="blog-link">Leer más <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="blog-card">
+          <div class="blog-img">
+            <img src="images/img2.jpeg" alt="Crianza positiva" loading="lazy">
+            <span class="blog-date">Abril 2026</span>
+          </div>
+          <div class="blog-content">
+            <span class="blog-category">Crianza Positiva</span>
+            <h3>Consejos para una crianza positiva y respetuosa</h3>
+            <p>Estrategias prácticas para criar niños seguros, felices y emocionalmente saludables desde el respeto y el amor.</p>
+            <a href="#" class="blog-link">Leer más <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="blog-card">
+          <div class="blog-img">
+            <img src="images/img3.jpeg" alt="Aprendizaje temprano" loading="lazy">
+            <span class="blog-date">Marzo 2026</span>
+          </div>
+          <div class="blog-content">
+            <span class="blog-category">Aprendizaje Temprano</span>
+            <h3>Estrategias de aprendizaje temprano que funcionan</h3>
+            <p>Métodos efectivos para estimular el aprendizaje en niños de 3 a 5 años a través del juego y la exploración.</p>
+            <a href="#" class="blog-link">Leer más <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="blog-card">
+          <div class="blog-img">
+            <img src="images/img4.jpeg" alt="Estimulación temprana" loading="lazy">
+            <span class="blog-date">Febrero 2026</span>
+          </div>
+          <div class="blog-content">
+            <span class="blog-category">Estimulación Temprana</span>
+            <h3>Beneficios de la estimulación temprana en bebés y niños</h3>
+            <p>Conoce cómo la estimulación temprana potencia el desarrollo cerebral y las habilidades fundamentales de los niños.</p>
+            <a href="#" class="blog-link">Leer más <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="blog-card">
+          <div class="blog-img">
+            <img src="images/img5.jpeg" alt="Desarrollo emocional" loading="lazy">
+            <span class="blog-date">Enero 2026</span>
+          </div>
+          <div class="blog-content">
+            <span class="blog-category">Desarrollo Emocional</span>
+            <h3>Cómo ayudar a los niños a gestionar sus emociones</h3>
+            <p>Aprende técnicas sencillas para enseñar a los niños a identificar, expresar y regular sus emociones de forma saludable.</p>
+            <a href="#" class="blog-link">Leer más <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="blog-card">
+          <div class="blog-img">
+            <img src="images/img6.jpeg" alt="Juegos educativos" loading="lazy">
+            <span class="blog-date">Diciembre 2025</span>
+          </div>
+          <div class="blog-content">
+            <span class="blog-category">Juegos Educativos</span>
+            <h3>Los mejores juegos educativos para aprender jugando</h3>
+            <p>Selección de juegos didácticos que combinan diversión y aprendizaje para niños en edad preescolar.</p>
+            <a href="#" class="blog-link">Leer más <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Contáctanos</span>
+        <h2>Estamos para Servirte</h2>
+        <div class="section-divider">
+          <span></span><i class="fas fa-star"></i><span></span>
+        </div>
+      </div>
+      <div class="contacto-grid">
+        <div class="contacto-info">
+          <div class="contacto-card">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h4>Dirección</h4>
+              <p>ADV Los Perales de Alto Qosqo Mz B Lt 1</p>
+            </div>
+          </div>
+          <div class="contacto-card">
+            <i class="fas fa-phone-alt"></i>
+            <div>
+              <h4>Teléfono</h4>
+              <p>+51 944566294</p>
+            </div>
+          </div>
+          <div class="contacto-card">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>Correo</h4>
+              <p>contacto@dulceesperanza.edu.pe</p>
+            </div>
+          </div>
+          <div class="contacto-card">
+            <i class="fas fa-clock"></i>
+            <div>
+              <h4>Horarios</h4>
+              <p>Lun - Vie: 8:00 am - 1:00 pm</p>
+              <p>Atención personalizada: 2:00 pm - 4:00 pm</p>
+            </div>
+          </div>
+          <div class="contacto-card">
+            <i class="fas fa-user-tie"></i>
+            <div>
+              <h4>Directora</h4>
+              <p>Erika Béjar Ichillumpa</p>
+            </div>
+          </div>
+          <a href="https://wa.me/51944566294?text=Hola,%20quiero%20información%20sobre%20la%20I.E.P%20Dulce%20Esperanza" class="contacto-whatsapp-btn" target="_blank">
+            <i class="fab fa-whatsapp"></i> Escríbenos por WhatsApp
+          </a>
+        </div>
+        <form class="contacto-form" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="formName" placeholder="Nombre completo" required>
+          </div>
+          <div class="form-group">
+            <input type="email" id="formEmail" placeholder="Correo electrónico" required>
+          </div>
+          <div class="form-group">
+            <input type="text" id="formPhone" placeholder="Teléfono">
+          </div>
+          <div class="form-group">
+            <select id="formSubject" required>
+              <option value="">Selecciona un motivo</option>
+              <option value="matricula">Matrícula</option>
+              <option value="informacion">Información general</option>
+              <option value="talleres">Talleres</option>
+              <option value="visita">Agendar visita</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <textarea id="formMessage" rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary form-submit">
+            <i class="fas fa-paper-plane"></i> Enviar mensaje
+          </button>
+        </form>
+      </div>
+      <div class="contacto-map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3879.0!2d-71.0!3d-13.5!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTPCsDMwJzAwLjAiUyA3McKwMDAnMDAuMCJX!5e0!3m2!1ses!2spe!4v1" width="100%" height="350" style="border:0; border-radius: 16px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ubicación"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHATBOT -->
+  <div class="chatbot" id="chatbot">
+    <div class="chatbot-header" id="chatbotToggle">
+      <div class="chatbot-header-info">
+        <div class="chatbot-avatar">
+          <i class="fas fa-robot"></i>
+        </div>
+        <div>
+          <h4>Dulce Bot</h4>
+          <span class="chatbot-status">En línea</span>
+        </div>
+      </div>
+      <button class="chatbot-close" id="chatbotClose">&times;</button>
+    </div>
+    <div class="chatbot-body" id="chatbotBody">
+      <div class="chatbot-msg bot">
+        <div class="chatbot-msg-content">
+          <p>¡Hola! Soy Dulce Bot, el asistente virtual de I.E.P Dulce Esperanza. ¿En qué puedo ayudarte?</p>
+        </div>
+        <span class="chatbot-time">Ahora</span>
+      </div>
+    </div>
+    <div class="chatbot-questions">
+      <button class="chatbot-q-btn" data-q="horarios">Horarios</button>
+      <button class="chatbot-q-btn" data-q="matricula">Matrícula</button>
+      <button class="chatbot-q-btn" data-q="talleres">Talleres</button>
+      <button class="chatbot-q-btn" data-q="ubicacion">Ubicación</button>
+      <button class="chatbot-q-btn" data-q="edades">Edades</button>
+      <button class="chatbot-q-btn" data-q="mensualidades">Mensualidades</button>
+    </div>
+    <div class="chatbot-input">
+      <input type="text" id="chatbotInput" placeholder="Escribe tu pregunta...">
+      <button id="chatbotSend" aria-label="Enviar"><i class="fas fa-paper-plane"></i></button>
+    </div>
+  </div>
+  <button class="chatbot-toggle" id="chatbotOpen" aria-label="Abrir chat">
+    <i class="fas fa-comment-dots"></i>
+  </button>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <i class="fas fa-school"></i>
+          <h3>I.E.P Dulce Esperanza</h3>
+          <p>Educamos con amor, creatividad y valores para un mejor futuro.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="https://wa.me/51944566294" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Enlaces</h4>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#talleres">Talleres</a></li>
+            <li><a href="#estimulacion">Estimulación</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contacto</h4>
+          <ul>
+            <li><i class="fas fa-map-marker-alt"></i> ADV Los Perales de Alto Qosqo Mz B Lt 1</li>
+            <li><i class="fas fa-phone"></i> +51 944566294</li>
+            <li><i class="fas fa-envelope"></i> contacto@dulceesperanza.edu.pe</li>
+            <li><i class="fas fa-user-tie"></i> Erika Béjar Ichillumpa</li>
+          </ul>
+        </div>
+        <div class="footer-hours">
+          <h4>Horarios</h4>
+          <ul>
+            <li><i class="fas fa-clock"></i> Lun - Vie: 8:00 am - 1:00 pm</li>
+            <li><i class="fas fa-clock"></i> Atención: 2:00 pm - 4:00 pm</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 I.E.P Dulce Esperanza. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
